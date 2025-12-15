@@ -1,0 +1,64 @@
+html, body, #root  {
+  margin: 0;
+    padding: 0;
+    height: 100%; /* Key: Makes them fill the screen */
+    width: 100%;
+    overflow: hidden; /* Optional: Prevents scrollbars if map fills content */
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.map-container-wrapper {
+    height: 100% !important; /* CHANGE to 100% to follow the parent's size */
+    width: 100% !important;
+    text-align: left !important;
+}
+
+/* 2. Reset styles that conflict with Leaflet's internal rendering and positioning */
+/* This is crucial due to your existing global styles (#root, body flex, etc.) */
+.map-container-wrapper {
+    text-align: left !important; /* Prevents controls/tiles from breaking due to centering */
+}
+
+.map-container-wrapper .leaflet-container {
+    /* Resets external position/transform overrides */
+    position: relative !important; 
+    transform: none !important; 
+    box-sizing: content-box; 
+    position: relative !important; 
+    transform: none !important;
+}

@@ -1,0 +1,131 @@
+/* -------------------------------------------------------------------------------- */
+/* Styles extracted from the working inline styles in Sidebar.js for external CSS */
+/* -------------------------------------------------------------------------------- */
+
+/* 1. Base Sidebar Container (Drawer Logic) */
+.sidebar {
+    /* POSITIONING & APPEARANCE */
+    position: fixed; 
+    top: 0; 
+    right: 0; 
+    height: 100%; 
+    width: 320px; 
+    background-color: white; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.5); 
+    z-index: 40; 
+    
+    /* ANIMATION */
+    transition: transform 0.3s ease-in-out;
+    
+    /* DEFAULT (CLOSED) STATE */
+    transform: translateX(100%); 
+}
+
+/* 2. Open State */
+.sidebar.sidebar-open {
+    /* OPEN STATE */
+    transform: translateX(0);
+}
+
+/* 3. Content Padding */
+.sidebar-content-padding {
+    padding: 20px;
+}
+
+/* -------------------------------------------------------------------------------- */
+/* 4. New Form and Dropdown Styles */
+/* -------------------------------------------------------------------------------- */
+
+.asset-select-label {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.asset-select {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    -webkit-appearance: none; /* Removes default dropdown arrow in WebKit */
+    -moz-appearance: none;    /* Removes default dropdown arrow in Mozilla */
+    appearance: none;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+.form-title-main {
+    margin-bottom: 15px;
+    font-weight: 700;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.form-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+/* Input Fields */
+.form-input {
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+/* Save Buttons */
+.form-button {
+    padding: 10px;
+    width: 100%;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+/* Driver Specific Styles */
+.driver-button {
+    background-color: #4CAF50; /* Green */
+}
+.driver-button:hover {
+    background-color: #45a049;
+}
+.driver-color {
+    color: #4CAF50;
+}
+
+/* Warehouse Specific Styles */
+.warehouse-button {
+    background-color: #007bff; /* Blue */
+}
+.warehouse-button:hover {
+    background-color: #0069d9;
+}
+.warehouse-color {
+    color: #007bff;
+}
+
+/* Info and Debugging Status */
+.form-info {
+    padding: 15px;
+    background-color: #f0f8ff;
+    border: 1px solid #cceeff;
+    border-radius: 4px;
+    color: #0056b3;
+    text-align: center;
+}
+
+.sidebar-status {
+    margin-top: 20px;
+    color: #666;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+    font-size: 0.9em;
+}
